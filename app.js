@@ -115,7 +115,7 @@ const ANSWERS = [
   "No. Invest in yourself, buy a gym membership. 🏋️",
   "Sell everything and buy a boat instead. ⛵",
   "Put it all in dog coin. Trust me, bro. 🐕",
-  "'Holy shit, it's so over. Panic-sell everything!' - Warren Buffet"
+  "'Holy shit, it's so over. Panic-sell everything!' - Warren Buffet",
   "Wait for the next halving, then panic. 🧊",
   "Buy now, cry later. Or cry now, buy later. 🤷",
 ];
