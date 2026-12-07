@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>Should I buy bitcoin? — Ask the crystal ball</title>
+  <meta name="description" content="Should I buy bitcoin? Rub the crystal ball for a yes, no, or maybe—and check the live Bitcoin price while you decide.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shouldibuybitcoin.epidot.at/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png" sizes="512x512">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shouldibuybitcoin.epidot.at/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Should I buy bitcoin?">
+  <meta property="og:title" content="Should I buy bitcoin?">
+  <meta property="og:description" content="Rub the crystal ball for a yes, no, or maybe — and check the live Bitcoin price while you decide.">
+  <meta property="og:image" content="https://shouldibuybitcoin.epidot.at/og.jpg">
+  <meta property="og:image:secure_url" content="https://shouldibuybitcoin.epidot.at/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Should I buy bitcoin? A crystal ball on a wooden stand under the live Bitcoin price.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Should I buy bitcoin?">
+  <meta name="twitter:description" content="Rub the crystal ball for a yes, no, or maybe—and check the live Bitcoin price while you decide.">
+  <meta name="twitter:image" content="https://shouldibuybitcoin.epidot.at/og.jpg">
+  <meta name="twitter:image:alt" content="Should I buy bitcoin? A crystal ball on a wooden stand under the live Bitcoin price.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=IBM+Plex+Mono:wght@400&family=Shantell+Sans:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Should I buy bitcoin?",
+    "url": "https://shouldibuybitcoin.epidot.at/",
+    "description": "Rub the crystal ball for a yes, no, or maybe—and check the live Bitcoin price while you decide.",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <script defer src="https://umami.zeitgeistapp.at/script.js" data-website-id="fa1df6cf-8c36-4ce5-9d4d-f6e3412432e4"></script>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#f7931a" d="M23.638 14.904c-1.602 6.43-8.113 10.34-14.542 8.736C2.67 22.05-1.244 15.525.362 9.105 1.962 2.67 8.475-1.243 14.9.358c6.43 1.605 10.342 8.115 8.738 14.548v-.002zm-6.35-4.613c.24-1.59-.974-2.45-2.64-3.03l.54-2.153-1.315-.33-.525 2.107c-.345-.087-.705-.167-1.064-.25l.526-2.127-1.32-.33-.54 2.165c-.285-.067-.565-.132-.84-.2l-1.815-.45-.35 1.407s.975.225.955.236c.535.136.63.486.615.766l-1.477 5.92c-.075.166-.24.406-.614.314.015.02-.96-.24-.96-.24l-.66 1.51 1.71.426.93.242-.54 2.19 1.32.327.54-2.17c.36.1.705.19 1.05.273l-.51 2.154 1.32.33.545-2.19c2.24.427 3.93.257 4.64-1.774.57-1.637-.03-2.58-1.217-3.196.854-.193 1.5-.76 1.68-1.93h.01zm-3.01 4.22c-.404 1.64-3.157.75-4.05.53l.72-2.9c.896.23 3.757.67 3.33 2.37zm.41-4.24c-.37 1.49-2.662.735-3.405.55l.654-2.64c.744.18 3.137.524 2.75 2.084v.006z"/>
+      </svg>
+      <p class="price" id="price">—</p>
+    </div>
+    <h1>Should I buy bitcoin?</h1>
+    <p class="lede">Rub the crystal ball to find out.</p>
+    <div class="prop">
+      <div class="ripples" id="ripples" aria-hidden="true"></div>
+      <div
+        id="oracle"
+        class="oracle"
+        tabindex="0"
+        role="button"
+        aria-label="Rub the crystal ball"
+        aria-describedby="verdict"
+      >
+        <div class="glass" aria-hidden="true">
+          <span class="glass-core"></span>
+          <span class="glass-spec"></span>
+          <span class="glass-spec glass-spec-lg"></span>
+          <canvas class="sparks" id="sparks" width="320" height="320"></canvas>
+        </div>
+        <span class="blot" id="blot"></span>
+        <p class="verdict" id="verdict" aria-live="polite"></p>
+      </div>
+      <div class="stand" aria-hidden="true">
+        <div class="stand-cup">
+          <span class="stand-cup-shine"></span>
+        </div>
+        <div class="stand-base">
+          <span class="stand-base-shine"></span>
+        </div>
+      </div>
+      <div class="cast-shadow" aria-hidden="true"></div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
